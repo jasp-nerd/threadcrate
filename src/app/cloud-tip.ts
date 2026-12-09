@@ -5,7 +5,7 @@
 // which never leaves the browser.
 import { browser } from 'wxt/browser';
 
-export const APIFY_ACTOR = 'https://apify.com/laptime/reddit-scraper';
+export const APIFY_ACTOR = 'https://apify.com/laptime/reddit-scraper?fpr=0ojymf';
 
 /** The actor's page, tagged so the author can see in Apify which pitch brought a visit. */
 export function cloudTipUrl(pitch: number): string {
@@ -14,6 +14,7 @@ export function cloudTipUrl(pitch: number): string {
   url.searchParams.set('utm_medium', 'extension');
   url.searchParams.set('utm_campaign', 'waiting-card');
   url.searchParams.set('utm_content', `pitch-${pitch}`);
+  url.searchParams.set('fpr', '0ojymf');
   return url.href;
 }
 

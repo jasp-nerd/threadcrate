@@ -23,7 +23,7 @@ export const LINKS = {
  * numbers when they change and update `pricesAsOf`.
  */
 export const APIFY = {
-  url: 'https://apify.com/laptime/reddit-scraper?utm_source=threadcrate-site&utm_medium=website&utm_campaign=threadcrate',
+  url: 'https://apify.com/laptime/reddit-scraper?utm_source=threadcrate-site&utm_medium=website&utm_campaign=threadcrate&fpr=0ojymf',
   /** What the free plan buys, said as volume: the site leads with this, not with money. */
   freeVolume: '5,000 posts free every month',
   freeComments: 'or about 10,000 comments',

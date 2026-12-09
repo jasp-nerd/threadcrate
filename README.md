@@ -18,15 +18,15 @@ It runs in your own browser and reads Reddit the way your browser does, at the p
 ## Want it in the cloud, or for your code and AI agents?
 
 <p align="center">
-  <a href="https://apify.com/laptime/reddit-scraper?utm_source=github&utm_medium=readme&utm_campaign=threadcrate"><img src="media/readme/apify-banner.png" width="720" alt="Reddit Scraper by Laptime, on Apify, from the maker of Threadcrate: any subreddit to a spreadsheet in seconds. 5,000 posts free every month, $0.99 per 1,000 posts, no code, API or MCP"></a>
+  <a href="https://apify.com/laptime/reddit-scraper?utm_source=github&utm_medium=readme&utm_campaign=threadcrate&fpr=0ojymf"><img src="media/readme/apify-banner.png" width="720" alt="Reddit Scraper by Laptime, on Apify, from the maker of Threadcrate: any subreddit to a spreadsheet in seconds. 5,000 posts free every month, $0.99 per 1,000 posts, no code, API or MCP"></a>
 </p>
 
-**[Reddit Scraper on Apify](https://apify.com/laptime/reddit-scraper?utm_source=github&utm_medium=readme&utm_campaign=threadcrate)** does what Threadcrate does, on a server: no tab to keep open, 100 posts in 3.4 seconds, and **5,000 posts free every month**.
+**[Reddit Scraper on Apify](https://apify.com/laptime/reddit-scraper?utm_source=github&utm_medium=readme&utm_campaign=threadcrate&fpr=0ojymf)** does what Threadcrate does, on a server: no tab to keep open, 100 posts in 3.4 seconds, and **5,000 posts free every month**.
 
 **No code:** paste a subreddit, post, search or user, click **Start**, then **Export** to Excel, CSV or JSON.
 
 <p align="center">
-  <a href="https://apify.com/laptime/reddit-scraper?utm_source=github&utm_medium=readme&utm_campaign=threadcrate"><img src="https://raw.githubusercontent.com/laptimehq/laptime-assets/main/howto/reddit-scraper-steps.jpg?v=20261120" width="720" alt="Reddit Scraper in Apify: paste a subreddit and click Start, get posts with their comment threads, export to Excel"></a>
+  <a href="https://apify.com/laptime/reddit-scraper?utm_source=github&utm_medium=readme&utm_campaign=threadcrate&fpr=0ojymf"><img src="https://raw.githubusercontent.com/laptimehq/laptime-assets/main/howto/reddit-scraper-steps.jpg?v=20261120" width="720" alt="Reddit Scraper in Apify: paste a subreddit and click Start, get posts with their comment threads, export to Excel"></a>
 </p>
 
 **Your AI agent:** one line gives Claude Code live Reddit data (Cursor, VS Code and Claude Desktop work too):
@@ -45,7 +45,7 @@ curl -X POST "https://api.apify.com/v2/acts/laptime~reddit-scraper/run-sync-get-
   -d '{"startUrls":[{"url":"https://www.reddit.com/r/webscraping/"}],"maxPostCount":100,"maxComments":5}'
 ```
 
-Python and JavaScript clients, schedules, webhooks, Make, Zapier and n8n are on the [actor's page](https://apify.com/laptime/reddit-scraper?utm_source=github&utm_medium=readme&utm_campaign=threadcrate).
+Python and JavaScript clients, schedules, webhooks, Make, Zapier and n8n are on the [actor's page](https://apify.com/laptime/reddit-scraper?utm_source=github&utm_medium=readme&utm_campaign=threadcrate&fpr=0ojymf).
 
 </details>
 
