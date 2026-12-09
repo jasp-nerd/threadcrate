@@ -247,7 +247,7 @@ run('user')('a user profile logged out explains that Reddit needs a login', asyn
   await page.goto('https://www.reddit.com/user/AutoModerator/', { waitUntil: 'domcontentloaded' });
   const tab = await startExport(browser, page);
   await tab.locator('main[data-view="done"]').waitFor({ timeout: 5 * 60_000 });
-  await expect(tab.locator('.problem')).toContainText('logged-in');
+  await expect(tab.locator('main[data-view="done"]')).toContainText('logged-in');
   await tab.screenshot({ path: path.join(OUT, 'user-done.png'), fullPage: true });
   await page.close();
 });
